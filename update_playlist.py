@@ -29,7 +29,7 @@ BASE_PLAYLIST_PATH = "playlists/playlist.m3u"
 
 # True  = সব চ্যানেলে CUSTOM_LOGO_URL ফিক্সড করে বসাবে
 # False = কাস্টম লোগো বসাবে না; সোর্সের নিজস্ব tvg-logo থাকলে নেবে, নাহলে চ্যানেলের আগের লোগো রাখবে
-FORCE_CUSTOM_LOGO_ALWAYS = False
+FORCE_CUSTOM_LOGO_ALWAYS = True
 UPDATE_CYCLE_RUN = True
 CUSTOM_LOGO_URL = "https://tinyurl.com/mr2dec8v"
 
