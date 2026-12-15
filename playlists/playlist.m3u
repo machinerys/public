@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-15 17:20
+# Last Updated (UTC): 2026-12-15 19:15
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Tashan
@@ -125,7 +125,7 @@ https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
 #EXTINF:-1 tvg-name="WION" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1 tvg-name="30A Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",30A Music
-https://30a-tv.com/music.m3u8
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-name="Cricket Gold" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",Cricket Gold
 https://d1nj4u39ja4cn0.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FLS-MuxIP-CricketGold/418.m3u8
 #EXTINF:-1 tvg-name="MTRSPT" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🏆 All Sports",MTRSPT
@@ -165,7 +165,7 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Sony Max 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8
 #EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Sony Movies
-http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
+https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 #EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Sony Pix
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",South Station
@@ -227,7 +227,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 #EXTINF:-1 tvg-name="Sun Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Sun Bangla
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Sony Aath
-http://27.124.71.27/Sony_Aath/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 #EXTINF:-1 tvg-name="Discover Pakistan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🌍 Discovery",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1 tvg-name="Discovering China" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🌍 Discovery",Discovering China
