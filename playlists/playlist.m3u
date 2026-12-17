@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-17 14:44
+# Last Updated (UTC): 2026-12-17 16:37
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Tashan
@@ -139,9 +139,9 @@ https://b-tr1.planetcast.in/asianet/master.m3u8
 #EXTINF:-1 tvg-name="Asianet Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Asianet Movies
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Bhojpuri
-https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/b4u_music.m3u8
 #EXTINF:-1 tvg-name="B4U Bhojpuri Plus" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Bhojpuri Plus
-https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",B4U Movies
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 tvg-name="Baiscope TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Baiscope TV
