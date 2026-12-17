@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-17 10:39
+# Last Updated (UTC): 2026-12-17 12:42
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Tashan
@@ -235,11 +235,11 @@ https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-name="Discovery" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🌍 Discovery",Discovery
 https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO
-http://45.228.234.30:16000/play/a008/index.m3u8
+http://190.108.91.206:9050/play/a035/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO 2
-http://45.228.234.30:16000/play/a008/index.m3u8
+http://190.108.91.206:9050/play/a035/index.m3u8
 #EXTINF:-1 tvg-name="HBO Sur 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO Sur 2
-http://45.228.234.30:16000/play/a008/index.m3u8
+http://45.188.229.33:8000/play/a12r/index.m3u8
 #EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Colors Bangla Cinema
 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="My favorite song." tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",My favorite song.
@@ -255,9 +255,9 @@ http://27.124.71.27/T-Sports/index.m3u8
 #EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="ATN News" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",ATN News
-https://tvsen7.aynaott.com/BBCNews/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-name="BTV CTG" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",BTV CTG
