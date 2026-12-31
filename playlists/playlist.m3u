@@ -1,5 +1,5 @@
 #EXTM3U
-# Last Updated (UTC): 2026-12-31 16:43
+# Last Updated (UTC): 2026-12-31 18:41
 #EXTINF:-1 tvg-name="STAR JALSHA HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",STAR JALSHA HD (Ads Only)
 https://yupptvcatchupire.yuppcdn.net/preview/starjalsha/1800.m3u8
 #EXTINF:-1 tvg-name="9X Tashan" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",9X Tashan
@@ -53,7 +53,7 @@ https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453
 #EXTINF:-1 tvg-name="IN | TV9 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",IN | TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-name="ENT | Dangal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | Dangal TV
-https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-name="ENT | DD Bharati" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | DD Bharati
 https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
 #EXTINF:-1 tvg-name="NEWS | Aaj Tak HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📰 News",NEWS | Aaj Tak HD
@@ -101,7 +101,7 @@ https://srktv.net/srktvhls/cdnlive_srktv.m3u8
 #EXTINF:-1 tvg-name="Drama 24" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Drama 24
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ENT | Dangal TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",ENT | Dangal TV
-https://live-dangal.akamaized.net/liveabr/pub-iodang10p4al/live_720p/chunks.m3u8
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Zee Bangla HD
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98881.ts
 #EXTINF:-1 tvg-name="Action Hollywood Movies" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Action Hollywood Movies
